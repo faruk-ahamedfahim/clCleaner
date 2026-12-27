@@ -19,12 +19,12 @@ When you run `bash install.sh`, it asks which TUI frontend you want to install:
 - **20 Real Offline CLI Tools**: Fixes CRLF endings, audits `PATH` (including leading/middle/trailing empty entries), converts Windows/POSIX paths, hardens `~/.ssh` permissions, sets safe Git defaults, inspects TCP ports, cleans package caches, analyzes disk usage, finds largest files, finds/cleans broken symlinks & empty directories, normalizes filenames, diagnoses Termux, moves safely to reversible trash, blocks zip-slip & symlink escapes on archive extraction, audits shell rc files, and exports secret-redacted environment reports.
 - **Built-in Help & Detailed Help**: Press `h` / `?` for Quick Help or `Ctrl+H` for the scrollable offline reference.
 - **Interactive Theme Editor (`e`)**: Edit all 9 palette colors and box styles right inside either TUI with validation and safe `key=value` saving (no `eval`, no `source`, refuses symlinks).
-- **Free, Offline & Secure**: MIT licensed, zero external APIs, zero telemetry, zero outbound `curl`/`wget` calls, `set -euo pipefail`, and `--dry-run` default.
+- **Free, Offline & Secure**: Apache licensed, zero external APIs, zero telemetry, zero outbound `curl`/`wget` calls, `set -euo pipefail`, and `--dry-run` default.
 
 ## Quick Start
 
 ```bash
-git clone https://github.com/<your-username>/clcleaner.git
+git clone https://github.com/faruk-ahamedfahim/clCleaner.git
 cd clcleaner
 chmod +x clcleaner.sh clcleaner_ui.py install.sh
 bash install.sh        # Interactive prompt: choose Bash (default) or Python Textual
