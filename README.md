@@ -1,5 +1,5 @@
 # clCLEANER
-
+![clCleaner Banner](banner.jpg)
 A **free, offline, safe** hybrid CLI repair toolkit with a **zero-dependency Bash TUI (default)** and an **optional Python Textual TUI** for ultra-smooth scrolling and mouse support on **Linux**, **Windows** (Git Bash / MSYS2 / WSL), and **Termux** (Android).
 
 ## Hybrid Architecture
