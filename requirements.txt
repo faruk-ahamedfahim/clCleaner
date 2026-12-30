@@ -1,3 +1,0 @@
-# Optional dependency ONLY for the Python Textual TUI frontend.
-# The default Bash TUI (clcleaner.sh) requires zero packages.
-textual>=0.80.0
