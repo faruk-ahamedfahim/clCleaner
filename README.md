@@ -1,4 +1,4 @@
-# clCLEANER
+# clCLEANER V 2.2.0
 ![clCleaner Banner](banner.jpg)
 A **100% free, offline-first, open-source** hybrid CLI repair toolkit with a **zero-dependency Bash TUI (default)** and an **optional Python Textual TUI** for **Linux**, **Windows** (Git Bash / MSYS2 / WSL / Cygwin), and **Termux** (Android).
 
